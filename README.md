@@ -22,9 +22,9 @@ and styled using Tailwind CSS, this app demonstrates key React concepts like ref
 
 ##  Tech Stack
 
-- **React.js** with functional components and hooks (`useState`, `useEffect`, etc.)
-- **CSS** for styling
-- **Vite** (or Create React App) for development environment and bundling
+- **React.js** with functional components and hooks.
+- **CSS** for styling.
+- **Vite** (or Create React App) for development environment and bundling.
 
 - **Vite** (or Create React App) for development environment and bundling
 - (Optional) **React Router** for client-side routing, if implemented
